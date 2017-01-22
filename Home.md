@@ -1,6 +1,6 @@
 Welcome to the ASDST wiki!
 
-With any luck, this wiki will negate the need for Bill Gates Word Documents to support the tools.
+This wiki will negate the need for other documents to support the toolset.
 
 WHAT A TOTAL PAIN IN THE REAR THAT A CUSTOM SIDEBAR IS NEEDED TO ORDER PAGES FOR A SIMPLE TOC COME ON GITHUB THAT IS NOT COOL
 
