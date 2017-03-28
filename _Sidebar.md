@@ -32,22 +32,22 @@ Acknowledgements
         6. Geodata > Search
         6. Geodata > Select
     6. Raster Tools
-6.3.1	Raster > Aggregate
-6.3.2	Raster > Block Statistics
-6.3.3	Raster > Build Attribute Table
-6.3.4	Raster > Calculate Statistics
-6.3.5	Raster > Clip
-6.3.6	Raster > Copy
-6.3.7	Raster > Lookup by Table
-6.3.8	Raster > Reclass by Table
-6.3.9	Raster > Reproject
-6.3.10	Raster > Resample
-6.3.11	Raster > Set NoData Value
-6.3.12	Raster > Set Value to Null
-6.3.13	Raster > Transform
-6.3.14	Raster > Tweak Values
-6.3.15	Raster > Values at Points
-7	Other tips – Generating a metadata file from ArcGIS geodata
-8	Glossary of terms
-9	Known issues and bugs
+        6. Raster > Aggregate
+        6. Raster > Block Statistics
+        6. Raster > Build Attribute Table
+        6. Raster > Calculate Statistics
+        6. Raster > Clip
+        6. Raster > Copy
+        6. Raster > Lookup by Table
+        6. Raster > Reclass by Table
+        6. Raster > Reproject
+        6. Raster > Resample
+        6. Raster > Set NoData Value
+        6. Raster > Set Value to Null
+        6. Raster > Transform
+        6. Raster > Tweak Values
+        6. Raster > Values at Points
+7 Other tips – Generating a metadata file from ArcGIS geodata
+8 Glossary of terms
+9 Known issues and bugs
 
