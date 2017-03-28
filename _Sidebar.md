@@ -1,8 +1,11 @@
-**Acknowledgements**
+# Acknowledgements
 
-1. Why use the Grid Garage Toobox?
-1.Using the Grid Garage Tools	7
-2.1	Adding Grid Garage to the ArcMap ArcToolbox	7
+# 1. Why use the Grid Garage Toobox?
+
+# 2. Using the Grid Garage Tools
+
+##   2.1 Adding Grid Garage to the ArcMap ArcToolbox
+
 2.2	How does Grid Garage work?	7
 2.2.1	Input and output tables	7
 2.2.2	Geodata outputs	11
