@@ -15,6 +15,4 @@ Optionally statistics for sub-regions such as those associated with conservation
 ![example](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_example.PNG)
 
 Future development of ASDST will hopefully enable reporting and charting of the derived information.
-ASDST v0.1 has been developed and tested with ArcGIS 10.1.
-
-. the ASDST is intended to hint-at and clarify workflow logic by the availability (or not) of ASDST commands within context.
+ASDST v1.0.0 has been developed and tested with ArcGIS 10.1.
