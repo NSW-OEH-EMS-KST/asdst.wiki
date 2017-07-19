@@ -1,8 +1,4 @@
-We thank the following ASDST testers 
-...
-who provided valuable feedback on the tools and the user guide, including: 
-.... 
+The software development component was funded by ... TODO Ask Mal for more info
 
-The software development component was funded by ...
+We thank the following ASDST testers... TODO fill out
 
-TODO Mal
