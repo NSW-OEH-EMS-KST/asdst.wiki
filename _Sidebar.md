@@ -3,7 +3,7 @@
 1. [Introduction](Introduction)
 2. [Installation](Installation)
 3. [Configuring ArcMap](Configuring-ArcMap)
-4. [Commands-and-Tools](Commands and Tools)
+4. [Commands and Tools](Commands-and-Tools)
     1. Label
     2. Configure Toolbox
     3. Creating a Project
