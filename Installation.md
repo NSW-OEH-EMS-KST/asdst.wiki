@@ -14,8 +14,8 @@ Note that due to the lock-down of computers by BIS, the standard method of using
 
 It is likely that you will need to manually copy the add-in file to a “well-known folder” so that ArcGIS can find the add-in.
 
-From the ArcGIS 10.1 Help:
->
+**From the ArcGIS 10.1 Help:**
+*>
 Add-ins are automatically discovered when ArcGIS for Desktop is started in a per user/per desktop version well-known folder.
 >
 For example:
@@ -27,4 +27,4 @@ Remember that a restart of ArcMap will be required after you copy the file to yo
 
 For a machine running Windows 10 and ArcGIS 10.4.1, the relevant WKT is
 
-C:\Users\USERNAME\Documents\ArcGIS\AddIns\Desktop10.4
+C:\Users\USERNAME\Documents\ArcGIS\AddIns\Desktop10.4*
