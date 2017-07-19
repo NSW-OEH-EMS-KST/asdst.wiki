@@ -7,5 +7,5 @@
     1. [Label](Label)
     2. [Configure Toolbox](Configure-Toolbox)
     3. [Creating a Project](Creating-a-Project)
-    4. Making a Context Calculation
-    5. Performing a Context Calculation
+    4. [Building Data](Building-Data)
+    5. [Calculating Context](Calculating-Context)
