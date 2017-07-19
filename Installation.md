@@ -4,7 +4,7 @@ The latest version of this file is can be downloaded here:
 https://github.com/NSW-OEH-EMS-KST/asdst/releases
 
 Download the file to your computer.
-![](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_download.PNG)
+![](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/github_download.PNG)
 
 Unpack the files to a folder on your machine.
 
