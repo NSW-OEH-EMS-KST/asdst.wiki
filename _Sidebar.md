@@ -1,7 +1,7 @@
 [Home](Home)  
 [Acknowledgements](Acknowledgements)
 1. [Introduction](Introduction)
-2. Installation
+2. [Installation](Installation)
 3. Configuring ArcMap
 4. Commands and Tools
     1. Label
