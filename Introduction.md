@@ -4,7 +4,9 @@ ASDST (Aboriginal Sites Decision Support Tools) is an ArcGIS extension that help
 
 ASDST is specifically designed to work within ArcMap. It is used to build map documents and file geo-databases within the context of an ASDST Project and to assist in the spatial analysis of the data.
 ![example](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_example.PNG)
+
 A valid ASDST project will contain layers derived from state-wide model data that have been built and stored locally within a project directory for a defined Area of Interest (AOI).
+![layers](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_layers.PNG)
 
 Statistics indicating a cultural loss since white invasion will be tabulated.
 ![project loss](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_project_loss.PNG)
