@@ -31,7 +31,9 @@ XP      : C:\Documents and Settings\<username>\My Documents\ArcGIS\AddIns\Deskto
 
 *C:\Users\USERNAME\Documents\ArcGIS\AddIns\Desktop10.4*
 
+Unpack the template mxd files to a local directory - a good candidate may be your AppData directory: c:\users\<username>\Local\AppData/ASDST directory).
+
 ***Source model data is required by the toolset. To obtain ASDST source data contact:***
 Mal.Ridges@environment.nsw.gov.au
 
-Unpack the source data to a directory (a good candidate may be your c:\users\<username>\Local\AppData/ASDST directory). The "Configure ASDST" tool can then be executed to update the extension settings to point to your source data and template map document.
+Unpack the source data to a directory (again a good candidate is your AppData directory). The "Configure ASDST" tool can then be executed to update the extension settings to point to your source data and template map document.
