@@ -2,7 +2,7 @@
 [Acknowledgements](Acknowledgements)
 1. [Introduction](Introduction)
 2. [Installation](Installation)
-3. [Configuring ArcMap](Configuring ArcMap)
+3. [Configuring ArcMap](Configuring-ArcMap)
 4. Commands and Tools
     1. Label
     2. Configure Toolbox
