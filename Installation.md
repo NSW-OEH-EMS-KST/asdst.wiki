@@ -4,7 +4,7 @@ The latest version of this file is can be downloaded here:
 https://github.com/NSW-OEH-EMS-KST/asdst/releases
 
 Download the file to your computer.
-[[/img/github_download.PNG]]
+![](img/github_download.PNG)
 
 To understand ArcGIS add-in installation refer to the ArcGIS online help for sharing and installing add-ins:
 
