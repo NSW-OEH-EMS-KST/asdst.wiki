@@ -7,7 +7,7 @@ ASDST is used to build map documents and file geo-databases within the context o
 A valid ASDST project will contain layers derived from state-wide model data that have been built and stored locally within a project directory for a defined Area of Interest (AOI).
 
 Statistics indicating a cultural loss since white invasion will be tabulated.
-
+![project loss](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/asdst_project_loss.PNG)
 Optionally statistics for sub-areas such as those associated with conservation can be tabulated.
 
 Future development of ASDST will hopefully enable reporting and charting of the derived information.
