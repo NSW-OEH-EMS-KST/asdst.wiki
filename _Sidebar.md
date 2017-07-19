@@ -1,5 +1,5 @@
 [Home](Home)  
-[Acknowledgements](Acknowledgements)  
+[Acknowledgements](Acknowledgements)
 1. [Introduction](Introduction)
 2. Installation
 3. Configuring ArcMap
