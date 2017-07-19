@@ -1,4 +1,4 @@
-You must first download the ASDST add-in extension file asdst_addin.esriaddin. 
+You must first download the ASDST add-in extension file *asdst_addin.esriaddin*. 
 
 The latest version of this file is can be downloaded here:
 https://github.com/NSW-OEH-EMS-KST/asdst/releases
@@ -12,12 +12,12 @@ To understand ArcGIS add-in installation refer to the ArcGIS online help for sha
 
 http://desktop.arcgis.com/en/arcmap/latest/analyze/python-addins/sharing-and-installing-add-ins.htm
 
-Note that due to the lock-down of computers by BIS, the standard method of using the ArcGIS Add-In Installation Utility described above will fail unless you have administrator privileges for your PC.
+Note that in the usual case, due to the lock-down of computers by BIS, the standard method of using the ArcGIS Add-In Installation Utility described above will fail unless you have administrator privileges for your PC.
 
 It is likely that you will need to manually copy the add-in file to a “well-known folder” so that ArcGIS can find the add-in.
 
 **From the ArcGIS 10.1 Help:**
-
+>
 *Add-ins are automatically discovered when ArcGIS for Desktop is started in a per user/per desktop version well-known folder.*
 
 *For example:*
