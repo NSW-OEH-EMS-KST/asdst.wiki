@@ -1,6 +1,7 @@
-You must first download the ASDST add-in extension file asdst_addin.esriaddin. The latest version of this file is within this repository's code. The direct link is
+You must first download the ASDST add-in extension file asdst_addin.esriaddin. 
 
-https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/asdst_addin/asdst_addin.esriaddin
+The latest version of this file is can be downloaded here:
+https://github.com/NSW-OEH-EMS-KST/asdst/releases
 
 Download the file to your computer.
 [[https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/downloadaddinannotated.png]]
