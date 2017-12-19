@@ -11,7 +11,7 @@ Unpack the files to a folder on your machine.
 Create a folder such as:
 ![](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/installfolder.PNG)
 
-Copy the unpacked file "asdst_addin.esriaddin" to *C:\Users\**YOUR_USERNAME**\Documents\ArcGIS\AddIns\Desktop10.4*
+Copy the unpacked file "asdst_addin.esriaddin" to *C:\Users\YOUR_USERNAME\Documents\ArcGIS\AddIns\Desktop10.4*
 
 Unpack the template mxd files to a local directory - a good candidate may be your AppData directory: c:\users\<username>\Local\AppData/ASDST directory).
 
