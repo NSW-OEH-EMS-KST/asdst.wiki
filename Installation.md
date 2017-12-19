@@ -3,7 +3,7 @@ You must first download the ASDST add-in extension file *asdst_addin.esriaddin*.
 The latest version of this file is can be downloaded here:
 https://github.com/NSW-OEH-EMS-KST/asdst/releases
 
-Download the *latest* file to your computer.
+Download the *latest* file to your computer. This will always be the top-most link on the releases page.
 ![](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/github_download.PNG)
 
 Unpack the files to a folder on your machine.
