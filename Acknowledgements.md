@@ -1,4 +1,4 @@
-The software development component was funded by ... TODO Ask Mal for more info
+The software development component was funded by ... TODO Mal: more info
 
-We thank the following ASDST testers... TODO fill out
+TODO Mal: Content suggestions??
 
