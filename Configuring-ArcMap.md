@@ -24,16 +24,6 @@ This will open the Extensions window. Check the box next to ASDST to enable the 
 
 Close the window. 
 
-**BUG WORKAROUND**
-
-ASDST v1.0.0 has been developed and tested with ArcGIS 10.4, and at this stage unfortunately suffers from a Python Addin bug that causes the addin to miss defined application events. A workaround procedure must be used. This bug was introduced in ArcGIS 10.2 and has been addressed in ArcGIS 10.5.1:
-> from ArcGIS 10.5.1 Issues Addressed List: https://support.esri.com/en/download/7514
-> BUG-000103736 Python add-in extensions are not turned on by default even if self.enabled is set to True.
-> https://community.esri.com/thread/199743-problems-with-event-handlers-not-firing-in-python-add-in-extensions
-
-The workaround is that *EACH TIME YOU START ARCMAP AND WISH TO USE THE ASDST EXTENSION*, you must go into the 'Extensions' dialog box as described above, unselect ASDST then reselect ASDST. Only by doing this will ArcMap properly load the extension. 
-
-
 Now the ASDST toolbar can be exposed for your use. Right-click with the mouse pointer on an empty part of a toolbar panel area and click 'ASDST'.
 
 ![Expose ASDST Toolbar](https://github.com/NSW-OEH-EMS-KST/asdst/blob/master/img/exposetoolbar.png)
@@ -47,4 +37,15 @@ For more complete information on customising the ArcMap user interface see
 http://desktop.arcgis.com/en/arcmap/latest/get-started/customizing-the-ui/about-configuring-the-user-interface.htm
 
 Once the add-in has been installed, the extension activated and the toolbar exposed we are ready to use the ASDST.
+
+**BUG WORKAROUND**
+
+ASDST v1.0.0 has been developed and tested with ArcGIS 10.4, and at this stage unfortunately suffers from a Python Addin bug that causes the addin to miss defined application events. A workaround procedure must be used. This bug was introduced in ArcGIS 10.2 and has been addressed in ArcGIS 10.5.1:
+> from ArcGIS 10.5.1 Issues Addressed List: https://support.esri.com/en/download/7514
+> BUG-000103736 Python add-in extensions are not turned on by default even if self.enabled is set to True.
+> https://community.esri.com/thread/199743-problems-with-event-handlers-not-firing-in-python-add-in-extensions
+
+The workaround is that *EACH TIME YOU START ARCMAP AND WISH TO USE THE ASDST EXTENSION*, you must go into the 'Extensions' dialog box as described above, *unselect ASDST then reselect ASDST*. Only by doing this will ArcMap properly load the extension. 
+
+Before doing this, after initial installation and exposure of the toolbar, the tools will appear disabled. Once the above procedure has been carried out, tools will be enabled (some always, other dependent upon the state of the map).
 
