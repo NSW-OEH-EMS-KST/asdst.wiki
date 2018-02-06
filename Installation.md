@@ -13,6 +13,13 @@ Create a folder such as:
 
 Double-click the unpacked file "asdst_addin.esriaddin" to install the addin. **Restart ArcMap**.
 
+** IF THIS DOES NOT WORK FOR YOU, ARCMAP MAY HAVE ADDIN RESTRICTIVE PERMISSIONS SET, which causes the installation utility to fail.** 
+
+If this occurs, then please try copying the .addin file to a location that ArcMap considers a "well known folder": The default add-in folder for ArcGIS 10.4 on a Windows 10, 7 or Windows Vista machine is as follows: 
+C:\Users\<username>\Documents\ArcGIS\AddIns\Desktop10.4
+
+Restart ArcMap.
+
 ***Source model data is required by the toolset. To obtain ASDST source data contact:***
 Mal.Ridges@environment.nsw.gov.au
 
