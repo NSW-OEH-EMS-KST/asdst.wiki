@@ -17,7 +17,7 @@ Double-click the unpacked file "asdst_addin.esriaddin" to install the addin. **R
 
 If this occurs, then please try copying the .addin file to a location that ArcMap considers a "well known folder", The default add-in folder for ArcGIS 10.4 on a Windows 10, 7 or Windows Vista machine is as follows:
 
-'C:\Users\<username>\Documents\ArcGIS\AddIns\Desktop10.4'
+> C:\Users\<username>\Documents\ArcGIS\AddIns\Desktop10.4
 
 After copying the file there, *Restart ArcMap*.
 
